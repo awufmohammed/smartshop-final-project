@@ -24,16 +24,17 @@ function calculateInvoice() {
     // const totalOutput = document.getElementById('totalCost');
     // const error = document.getElementById('error');
 
-    // jQuery selectors
-    const subtotalOutput = $('#subtotal');
-    const totalOutput = $('#totalCost');
-    const error = $('#error');
+    // jQuery selectors and DOM traversal
+    const form = $('#invoiceForm');
+    const subtotalOutput = form.find('#subtotal');
+    const totalOutput = form.find('#totalCost');
+    const error = form.find('#error');
 
     if (fields.some(field => !field.validity.valid ||
         !Number.isFinite(Number(field.value)))) {
 
         // Original JavaScript
-        // error.textContent = 'Enter valid amounts.';
+        // error.textContent = 'Enter nonnegative amounts and a tax rate from 0 to 100, using up to two decimal places.';
         // subtotalOutput.textContent = totalOutput.textContent = '—';
 
         error.text('Enter nonnegative amounts and a tax rate from 0 to 100, using up to two decimal places.');
