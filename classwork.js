@@ -90,6 +90,12 @@ const classAssignments = [
   //   category: "JavaScript",
   //   url: "assignments/my-next-assignment.html"
   // }
+  ,{
+    title: "Complete Back End JS for Form Built Last Week",
+    description: "Invoice form with JavaScript calculations.",
+    category: "JavaScript",
+    url: "invoice.html"
+}
 ];
 
 function showClassWork() {
