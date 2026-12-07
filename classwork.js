@@ -96,6 +96,18 @@ const classAssignments = [
     category: "JavaScript",
     url: "invoice.html"
 }
+  ,{
+    title: "Exercise in E-Book PG. 521 - Project 7-4",
+    description: "Displays customer delivery information.",
+    category: "JavaScript",
+    url: "HandsOnProject7-4/index.htm"
+},
+{
+    title: "Exercise in E-Book PG. 521 - Project 7-5",
+    description: "Displays delivery information and complete pizza order details.",
+    category: "JavaScript",
+    url: "HandsOnProject7-5/index.htm"
+}
 ];
 
 function showClassWork() {
