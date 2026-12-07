@@ -90,24 +90,6 @@ const classAssignments = [
   //   category: "JavaScript",
   //   url: "assignments/my-next-assignment.html"
   // }
-  <div class="app-card">
-    <h2>Complete Back End JS for Form</h2>
-    <p>Invoice form with JavaScript calculations.</p>
-    <a class="app-link" href="invoice.html">
-        View Assignment
-    </a>
-</div>
-
-<div class="app-card">
-    <h2>Exercise in E-Book - Page 521</h2>
-    <p>JavaScript pizza order application.</p>
-    <a class="app-link" href="HandsOnProject7-4/index.htm">
-        Project 7-4
-    </a>
-    <a class="app-link" href="HandsOnProject7-5/index.htm">
-        Project 7-5
-    </a>
-</div>
 ];
 
 function showClassWork() {
